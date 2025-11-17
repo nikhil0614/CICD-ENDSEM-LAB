@@ -1,0 +1,12 @@
+{
+  "name": "crms-in-memory-backend",
+  "version": "1.0.0",
+  "description": "In-memory backend for CRMS for testing environments.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
